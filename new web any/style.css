@@ -1,0 +1,19 @@
+.carousel-item img {
+      height: 100vh;
+      object-fit: cover;
+      width: 101%;
+    }
+.carousel-caption {
+      bottom: 35%;
+ }
+ @media (max-width: 768px) {
+      .carousel-caption h5 {
+        font-size: 2rem;
+      }
+      .carousel-caption p {
+        font-size: 1rem;
+      }
+ }
+.div{
+    width: 500vh;
+}
